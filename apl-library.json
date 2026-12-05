@@ -1,0 +1,20 @@
+{
+  "name": "witan",
+  "package": "witan",
+  "version": "1.0.0",
+  "title": "مكتبة witan — مكتبة witan للغة APL للغة APL",
+  "description": "مكتبة witan للغة APL. كلمات عربية للغة APL تلف حزمة witan.",
+  "entry": "witan_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "witan"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "witan"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-witan"
+}
